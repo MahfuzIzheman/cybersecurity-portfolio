@@ -1,0 +1,66 @@
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+
+}
+
+<p>Date: @DateTime.Now.ToShortDateString()</p>
+<form method="post">
+    <table>
+
+
+        <tr>
+            <td>
+                UserName
+            </td>
+
+            <td>
+                <input type="text" name="UN" value="" />
+            </td>
+
+        </tr>
+
+
+
+
+        <tr>
+            <td>
+                Password
+            </td>
+
+            <td>
+                <input type="password" name="PAS"  />
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>
+
+                Remember Me <input type="checkbox" name="REM" value="" />
+            </td>
+
+        </tr>
+
+
+        <tr></tr>
+        <tr></tr>
+
+
+        <tr>
+            <td></td>
+            <td>
+                <input type="submit" name="" value="Submit" />
+            </td>
+
+            <td>
+                <a href="/User/Register" class="btn btn-link">Register</a>
+            </td>
+        </tr>
+
+        
+
+    </table>
+</form>

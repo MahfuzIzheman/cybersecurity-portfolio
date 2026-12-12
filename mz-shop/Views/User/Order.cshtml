@@ -1,0 +1,38 @@
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@{
+    ViewData["Title"] = "طلب المنتج";
+}
+
+<h2>طلب المنتج</h2>
+
+<form method="post">
+
+    <label>الاسم:</label>
+    <input name="name" required />
+
+    <label>رقم الهاتف:</label>
+    <input name="phone" required />
+
+    <label>العنوان:</label>
+    <input name="address" required />
+
+    <label>تاريخ الاستلام:</label>
+    <input name="deliveryDate" type="date" />
+
+    <br />
+    <button type="submit" class="btn btn-success">إرسال الطلب</button>
+</form>
+
+@if (ViewBag.Confirm != null)
+{
+    <p style="color: green; font-weight: bold;">@ViewBag.Confirm</p>
+}
+
+
+
+
+
